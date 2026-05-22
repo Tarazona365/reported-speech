@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reported Speech - B2 Level</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f9fafb;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        /* Colors based on the provided image */
+        :root {
+            --campus-blue: #4267B2; /* Matches the vibrant blue in the active tab */
+            --campus-blue-hover: #365899;
+            --campus-gray: #5f6368;
+            --campus-border: #e5e7eb;
+        }
+
+        .text-campus-blue { color: var(--campus-blue); }
+        .bg-campus-blue { background-color: var(--campus-blue); }
+        .hover-bg-campus-blue:hover { background-color: var(--campus-blue-hover); }
+
+        /* Tab Content Control */
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Sidebar active state */
+        .nav-item.active {
+            background-color: var(--campus-blue);
+            color: white;
+            font-weight: 500;
+        }
+        
+        .nav-item.active svg {
+            stroke: white;
+            fill: white;
+        }
+
+        .nav-item {
+            color: var(--campus-gray);
+            transition: all 0.2s ease;
+        }
+        
+        .nav-item:hover:not(.active) {
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+    </style>
+</head>
+<body class="flex h-screen text-gray-800">
+
+    <!-- Sidebar (Mimicking the uploaded image) -->
+    <aside class="w-64 bg-white border-r border-gray-200 flex flex-col h-full flex-shrink-0">
+        <!-- Logo Area -->
+        <div class="h-16 flex items-center justify-center border-b border-gray-200">
+            <h1 class="text-3xl font-bold tracking-tighter text-gray-800" style="font-family: 'Arial Black', sans-serif;">campus</h1>
+        </div>
+        
+        <!-- Navigation Tabs -->
+        <nav class="flex-1 px-3 py-4 space-y-1 overflow-y-auto">
+            <button onclick="switchTab('explanation', this)" class="nav-item active w-full flex items-center gap-3 px-4 py-3 rounded-lg text-left focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                Theory & Rules
+            </button>
+            <button onclick="switchTab('examples', this)" class="nav-item w-full flex items-center gap-3 px-4 py-3 rounded-lg text-left focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+                Examples
+            </button>
+            <button onclick="switchTab('exercises', this)" class="nav-item w-full flex items-center gap-3 px-4 py-3 rounded-lg text-left focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                Exercises
+            </button>
+        </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="flex-1 flex flex-col h-full overflow-hidden bg-white">
+        <!-- Topbar -->
+        <header class="h-16 flex items-center px-8 border-b border-gray-200 bg-white">
+            <h2 class="text-xl font-bold text-gray-900">Portal Teachers <span class="text-gray-400 font-normal mx-2">|</span> B2 Grammar: Reported Speech</h2>
+        </header>
+
+        <!-- Scrollable Content Container -->
+        <div class="flex-1 overflow-y-auto p-8 bg-gray-50">
+            <div class="max-w-4xl mx-auto bg-white rounded-xl border border-gray-200 shadow-sm p-8">
+
+                <!-- TAB 1: EXPLANATION -->
+                <div id="explanation" class="tab-content active">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b pb-2">Understanding Reported Speech (B2 Level)</h2>
+                    
+                    <p class="mb-4 text-gray-600">Reported speech (or indirect speech) is used to tell someone what another person said, without using their exact words. At a B2 level, you must master tense backshifting, pronoun changes, and, crucially, <strong>advanced reporting verbs</strong>.</p>
+
+                    <h3 class="text-xl font-semibold text-gray-800 mt-6 mb-3 text-campus-blue">1. Tense Backshifting</h3>
+                    <p class="mb-3 text-gray-600">When the reporting verb (e.g., <em>said, told</em>) is in the past, the verb tense in the reported sentence usually moves one step back into the past.</p>
+                    <table class="w-full text-left border-collapse mb-6">
+                        <thead>
+                            <tr class="bg-gray-100 border-y border-gray-200">
+                                <th class="p-3 font-semibold text-gray-700">Direct Speech Tense</th>
+                                <th class="p-3 font-semibold text-gray-700">Reported Speech Tense</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-gray-600">
+                            <tr class="border-b border-gray-100">
+                                <td class="p-3">Present Simple (I <strong>work</strong>)</td>
+                                <td class="p-3">Past Simple (He said he <strong>worked</strong>)</td>
+                            </tr>
+                            <tr class="border-b border-gray-100">
+                                <td class="p-3">Present Continuous (I <strong>am working</strong>)</td>
+                                <td class="p-3">Past Continuous (He said he <strong>was working</strong>)</td>
+                            </tr>
+                            <tr class="border-b border-gray-100">
+                                <td class="p-3">Past Simple (I <strong>worked</strong>)</td>
+                                <td class="p-3">Past Perfect (He said he <strong>had worked</strong>)</td>
+                            </tr>
+                            <tr class="border-b border-gray-100">
+                                <td class="p-3">Present Perfect (I <strong>have worked</strong>)</td>
+                                <td class="p-3">Past Perfect (He said he <strong>had worked</strong>)</td>
+                            </tr>
+                            <tr class="border-b border-gray-100">
+                                <td class="p-3">Will (I <strong>will work</strong>)</td>
+                                <td class="p-3">Would (He said he <strong>would work</strong>)</td>
+                            </tr>
+                            <tr class="border-b border-gray-100">
+                                <td class="p-3">Must / Have to</td>
+                                <td class="p-3">Had to</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    
+                    <div class="bg-blue-50 border-l-4 border-blue-500 p-4 mb-6 text-sm text-blue-800">
+                        <strong>B2 Exception:</strong> We do not need to change the tense if the reporting verb is in the present (e.g., <em>She says...</em>) OR if the statement is still generally true (e.g., <em>He told me the earth is round.</em>).
+                    </div>
+
+                    <h3 class="text-xl font-semibold text-gray-800 mt-6 mb-3 text-campus-blue">2. Advanced Reporting Verbs (B2 Focus)</h3>
+                    <p class="mb-3 text-gray-600">Instead of always using "said" or "told", B2 English relies on verbs that summarize the speaker's intention. These follow specific grammatical patterns:</p>
+                    <ul class="list-disc pl-6 space-y-2 text-gray-600">
+                        <li><strong>Verb + infinitive:</strong> offer, promise, refuse, threaten. <br><span class="text-sm text-gray-500">Ex: He threatened to call the police.</span></li>
+                        <li><strong>Verb + object + infinitive:</strong> advise, ask, convince, encourage, invite, remind, warn. <br><span class="text-sm text-gray-500">Ex: She warned me not to touch the oven.</span></li>
+                        <li><strong>Verb + gerund (-ing):</strong> admit, deny, recommend, suggest. <br><span class="text-sm text-gray-500">Ex: They denied stealing the money.</span></li>
+                        <li><strong>Verb + preposition + gerund:</strong> apologize for, insist on, object to. <br><span class="text-sm text-gray-500">Ex: He apologized for being late.</span></li>
+                    </ul>
+                </div>
+
+                <!-- TAB 2: EXAMPLES -->
+                <div id="examples" class="tab-content">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b pb-2">Examples in Context</h2>
+                    
+                    <div class="space-y-6">
+                        <!-- Example 1 -->
+                        <div class="bg-white border border-gray-200 rounded-lg p-5 shadow-sm">
+                            <h4 class="font-bold text-gray-700 mb-2">1. Changing Time and Place</h4>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="bg-gray-50 p-3 rounded border-l-4 border-gray-400">
+                                    <span class="text-xs font-bold text-gray-500 uppercase tracking-wider">Direct</span>
+                                    <p class="mt-1 font-medium italic">"I will leave this package here tomorrow."</p>
+                                </div>
+                                <div class="bg-blue-50 p-3 rounded border-l-4 border-blue-500">
+                                    <span class="text-xs font-bold text-campus-blue uppercase tracking-wider">Reported</span>
+                                    <p class="mt-1 font-medium">He said he would leave <strong>that</strong> package <strong>there</strong> <strong>the following day</strong>.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Example 2 -->
+                        <div class="bg-white border border-gray-200 rounded-lg p-5 shadow-sm">
+                            <h4 class="font-bold text-gray-700 mb-2">2. Reported Questions</h4>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="bg-gray-50 p-3 rounded border-l-4 border-gray-400">
+                                    <span class="text-xs font-bold text-gray-500 uppercase tracking-wider">Direct</span>
+                                    <p class="mt-1 font-medium italic">"Where did you buy your car?"</p>
+                                </div>
+                                <div class="bg-blue-50 p-3 rounded border-l-4 border-blue-500">
+                                    <span class="text-xs font-bold text-campus-blue uppercase tracking-wider">Reported</span>
+                                    <p class="mt-1 font-medium">She asked me <strong>where I had bought</strong> my car.</p>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-500 mt-2">Notice that in reported questions, we use statement word order (Subject + Verb). We do NOT use auxiliary verbs like did/do/does.</p>
+                        </div>
+
+                        <!-- Example 3 -->
+                        <div class="bg-white border border-gray-200 rounded-lg p-5 shadow-sm">
+                            <h4 class="font-bold text-gray-700 mb-2">3. Using Advanced Reporting Verbs</h4>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="bg-gray-50 p-3 rounded border-l-4 border-gray-400">
+                                    <span class="text-xs font-bold text-gray-500 uppercase tracking-wider">Direct</span>
+                                    <p class="mt-1 font-medium italic">"You should really apply for the manager position, Sarah."</p>
+                                </div>
+                                <div class="bg-blue-50 p-3 rounded border-l-4 border-blue-500">
+                                    <span class="text-xs font-bold text-campus-blue uppercase tracking-wider">Reported</span>
+                                    <p class="mt-1 font-medium">He <strong>encouraged Sarah to apply</strong> for the manager position.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 3: EXERCISES -->
+                <div id="exercises" class="tab-content">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-2">Practice Exercises</h2>
+                    <p class="text-gray-600 mb-6 border-b pb-4">Complete the two exercises below to test your knowledge. Each exercise is worth 7 points.</p>
+
+                    <!-- EXERCISE 1 -->
+                    <div class="mb-10">
+                        <div class="flex justify-between items-center bg-gray-100 p-3 rounded-t-lg border border-gray-200">
+                            <h3 class="text-lg font-bold text-campus-blue">Exercise 1: Tense Backshifting</h3>
+                            <span class="bg-white px-2 py-1 rounded text-sm font-bold text-gray-600 border shadow-sm">7 Points</span>
+                        </div>
+                        <div class="border border-t-0 border-gray-200 rounded-b-lg p-5 bg-white">
+                            <p class="mb-4 text-sm text-gray-600">Choose the correct reported speech option for each direct statement.</p>
+                            <form id="ex1-form" class="space-y-5">
+                                
+                                <div>
+                                    <p class="font-medium text-gray-800">1. "I am waiting for the bus."</p>
+                                    <p class="text-sm text-gray-600 mb-1">She said...</p>
+                                    <select class="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" data-answer="a">
+                                        <option value="">-- Select option --</option>
+                                        <option value="a">she was waiting for the bus.</option>
+                                        <option value="b">she is waiting for the bus.</option>
+                                        <option value="c">she had been waiting for the bus.</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <p class="font-medium text-gray-800">2. "Have you finished the report?"</p>
+                                    <p class="text-sm text-gray-600 mb-1">My boss asked me...</p>
+                                    <select class="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" data-answer="b">
+                                        <option value="">-- Select option --</option>
+                                        <option value="a">if I finished the report.</option>
+                                        <option value="b">if I had finished the report.</option>
+                                        <option value="c">have I finished the report.</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <p class="font-medium text-gray-800">3. "We went to Paris last year."</p>
+                                    <p class="text-sm text-gray-600 mb-1">They told us...</p>
+                                    <select class="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" data-answer="c">
+                                        <option value="">-- Select option --</option>
+                                        <option value="a">they went to Paris the previous year.</option>
+                                        <option value="b">they have gone to Paris last year.</option>
+                                        <option value="c">they had gone to Paris the previous year.</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <p class="font-medium text-gray-800">4. "I will call you tomorrow."</p>
+                                    <p class="text-sm text-gray-600 mb-1">He promised...</p>
+                                    <select class="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" data-answer="a">
+                                        <option value="">-- Select option --</option>
+                                        <option value="a">he would call me the following day.</option>
+                                        <option value="b">he will call me tomorrow.</option>
+                                        <option value="c">he called me the next day.</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <p class="font-medium text-gray-800">5. "Where are my keys?"</p>
+                                    <p class="text-sm text-gray-600 mb-1">He wondered...</p>
+                                    <select class="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" data-answer="c">
+                                        <option value="">-- Select option --</option>
+                                        <option value="a">where are his keys.</option>
+                                        <option value="b">where his keys are.</option>
+                                        <option value="c">where his keys were.</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <p class="font-medium text-gray-800">6. "Don't open the door!"</p>
+                                    <p class="text-sm text-gray-600 mb-1">She warned me...</p>
+                                    <select class="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" data-answer="b">
+                                        <option value="">-- Select option --</option>
+                                        <option value="a">to not open the door.</option>
+                                        <option value="b">not to open the door.</option>
+                                        <option value="c">don't open the door.</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <p class="font-medium text-gray-800">7. "I must leave immediately."</p>
+                                    <p class="text-sm text-gray-600 mb-1">He said...</p>
+                                    <select class="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500" data-answer="c">
+                                        <option value="">-- Select option --</option>
+                                        <option value="a">he must left immediately.</option>
+                                        <option value="b">he must to leave immediately.</option>
+                                        <option value="c">he had to leave immediately.</option>
+                                    </select>
+                                </div>
+                            </form>
+                            <div class="mt-4 flex items-center justify-between">
+                                <button onclick="gradeExercise1()" class="bg-campus-blue hover-bg-campus-blue text-white font-medium py-2 px-6 rounded transition-colors shadow-sm">Check Exercise 1</button>
+                                <span id="ex1-score" class="font-bold text-lg hidden">Score: <span class="text-campus-blue">0</span> / 7</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- EXERCISE 2 -->
+                    <div>
+                        <div class="flex justify-between items-center bg-gray-100 p-3 rounded-t-lg border border-gray-200">
+                            <h3 class="text-lg font-bold text-campus-blue">Exercise 2: Advanced Reporting Verbs</h3>
+                            <span class="bg-white px-2 py-1 rounded text-sm font-bold text-gray-600 border shadow-sm">7 Points</span>
+                        </div>
+                        <div class="border border-t-0 border-gray-200 rounded-b-lg p-5 bg-white">
+                            <p class="mb-4 text-sm text-gray-600">Fill in the blanks with the correct reporting verb to match the meaning of the direct speech. <br><em>Verbs to use: admitted, advised, apologized, denied, offered, refused, suggested.</em></p>
+                            
+                            <form id="ex2-form" class="space-y-4">
+                                
+                                <div class="flex flex-col md:flex-row md:items-center gap-2">
+                                    <div class="md:w-1/2">
+                                        <p class="text-sm text-gray-800">1. "No, I definitely didn't take your laptop."</p>
+                                    </div>
+                                    <div class="md:w-1/2 flex items-center gap-2">
+                                        <span class="text-sm text-gray-600">He</span>
+                                        <select class="p-1 border border-gray-300 rounded text-sm w-32 focus:ring-2 focus:ring-blue-500" data-answer="denied">
+                                            <option value="">---</option>
+                                            <option value="admitted">admitted</option><option value="advised">advised</option><option value="apologized">apologized</option><option value="denied">denied</option><option value="offered">offered</option><option value="refused">refused</option><option value="suggested">suggested</option>
+                                        </select>
+                                        <span class="text-sm text-gray-600">taking my laptop.</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-col md:flex-row md:items-center gap-2">
+                                    <div class="md:w-1/2">
+                                        <p class="text-sm text-gray-800">2. "I'm so sorry I broke the window."</p>
+                                    </div>
+                                    <div class="md:w-1/2 flex items-center gap-2">
+                                        <span class="text-sm text-gray-600">She</span>
+                                        <select class="p-1 border border-gray-300 rounded text-sm w-32 focus:ring-2 focus:ring-blue-500" data-answer="apologized">
+                                            <option value="">---</option>
+                                            <option value="admitted">admitted</option><option value="advised">advised</option><option value="apologized">apologized</option><option value="denied">denied</option><option value="offered">offered</option><option value="refused">refused</option><option value="suggested">suggested</option>
+                                        </select>
+                                        <span class="text-sm text-gray-600">for breaking the window.</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-col md:flex-row md:items-center gap-2">
+                                    <div class="md:w-1/2">
+                                        <p class="text-sm text-gray-800">3. "You really should see a doctor about that cough."</p>
+                                    </div>
+                                    <div class="md:w-1/2 flex items-center gap-2">
+                                        <span class="text-sm text-gray-600">My mother</span>
+                                        <select class="p-1 border border-gray-300 rounded text-sm w-32 focus:ring-2 focus:ring-blue-500" data-answer="advised">
+                                            <option value="">---</option>
+                                            <option value="admitted">admitted</option><option value="advised">advised</option><option value="apologized">apologized</option><option value="denied">denied</option><option value="offered">offered</option><option value="refused">refused</option><option value="suggested">suggested</option>
+                                        </select>
+                                        <span class="text-sm text-gray-600">me to see a doctor.</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-col md:flex-row md:items-center gap-2">
+                                    <div class="md:w-1/2">
+                                        <p class="text-sm text-gray-800">4. "Why don't we order pizza for dinner?"</p>
+                                    </div>
+                                    <div class="md:w-1/2 flex items-center gap-2">
+                                        <span class="text-sm text-gray-600">Mark</span>
+                                        <select class="p-1 border border-gray-300 rounded text-sm w-32 focus:ring-2 focus:ring-blue-500" data-answer="suggested">
+                                            <option value="">---</option>
+                                            <option value="admitted">admitted</option><option value="advised">advised</option><option value="apologized">apologized</option><option value="denied">denied</option><option value="offered">offered</option><option value="refused">refused</option><option value="suggested">suggested</option>
+                                        </select>
+                                        <span class="text-sm text-gray-600">ordering pizza.</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-col md:flex-row md:items-center gap-2">
+                                    <div class="md:w-1/2">
+                                        <p class="text-sm text-gray-800">5. "Okay, it's true. I lost the documents."</p>
+                                    </div>
+                                    <div class="md:w-1/2 flex items-center gap-2">
+                                        <span class="text-sm text-gray-600">He</span>
+                                        <select class="p-1 border border-gray-300 rounded text-sm w-32 focus:ring-2 focus:ring-blue-500" data-answer="admitted">
+                                            <option value="">---</option>
+                                            <option value="admitted">admitted</option><option value="advised">advised</option><option value="apologized">apologized</option><option value="denied">denied</option><option value="offered">offered</option><option value="refused">refused</option><option value="suggested">suggested</option>
+                                        </select>
+                                        <span class="text-sm text-gray-600">losing the documents.</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-col md:flex-row md:items-center gap-2">
+                                    <div class="md:w-1/2">
+                                        <p class="text-sm text-gray-800">6. "I'll help you carry those heavy bags."</p>
+                                    </div>
+                                    <div class="md:w-1/2 flex items-center gap-2">
+                                        <span class="text-sm text-gray-600">The young man</span>
+                                        <select class="p-1 border border-gray-300 rounded text-sm w-32 focus:ring-2 focus:ring-blue-500" data-answer="offered">
+                                            <option value="">---</option>
+                                            <option value="admitted">admitted</option><option value="advised">advised</option><option value="apologized">apologized</option><option value="denied">denied</option><option value="offered">offered</option><option value="refused">refused</option><option value="suggested">suggested</option>
+                                        </select>
+                                        <span class="text-sm text-gray-600">to carry the bags.</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-col md:flex-row md:items-center gap-2">
+                                    <div class="md:w-1/2">
+                                        <p class="text-sm text-gray-800">7. "No, I won't work on the weekend without pay!"</p>
+                                    </div>
+                                    <div class="md:w-1/2 flex items-center gap-2">
+                                        <span class="text-sm text-gray-600">She</span>
+                                        <select class="p-1 border border-gray-300 rounded text-sm w-32 focus:ring-2 focus:ring-blue-500" data-answer="refused">
+                                            <option value="">---</option>
+                                            <option value="admitted">admitted</option><option value="advised">advised</option><option value="apologized">apologized</option><option value="denied">denied</option><option value="offered">offered</option><option value="refused">refused</option><option value="suggested">suggested</option>
+                                        </select>
+                                        <span class="text-sm text-gray-600">to work on the weekend.</span>
+                                    </div>
+                                </div>
+
+                            </form>
+                            <div class="mt-6 flex items-center justify-between">
+                                <button onclick="gradeExercise2()" class="bg-campus-blue hover-bg-campus-blue text-white font-medium py-2 px-6 rounded transition-colors shadow-sm">Check Exercise 2</button>
+                                <span id="ex2-score" class="font-bold text-lg hidden">Score: <span class="text-campus-blue">0</span> / 7</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Tab switching logic
+        function switchTab(tabId, element) {
+            // Remove active classes from all nav items
+            document.querySelectorAll('.nav-item').forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            // Hide all tab contents
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Add active class to clicked nav item
+            element.classList.add('active');
+            
+            // Show corresponding tab content
+            document.getElementById(tabId).classList.add('active');
+        }
+
+        // Grading logic for Exercise 1
+        function gradeExercise1() {
+            let score = 0;
+            const selects = document.querySelectorAll('#ex1-form select');
+            
+            selects.forEach(select => {
+                const answer = select.getAttribute('data-answer');
+                // Reset styles
+                select.classList.remove('border-green-500', 'bg-green-50', 'border-red-500', 'bg-red-50');
+                
+                if (select.value === answer) {
+                    score++;
+                    select.classList.add('border-green-500', 'bg-green-50');
+                } else if (select.value !== "") {
+                    select.classList.add('border-red-500', 'bg-red-50');
+                }
+            });
+
+            const scoreDisplay = document.getElementById('ex1-score');
+            scoreDisplay.querySelector('span').innerText = score;
+            scoreDisplay.classList.remove('hidden');
+        }
+
+        // Grading logic for Exercise 2
+        function gradeExercise2() {
+            let score = 0;
+            const selects = document.querySelectorAll('#ex2-form select');
+            
+            selects.forEach(select => {
+                const answer = select.getAttribute('data-answer');
+                // Reset styles
+                select.classList.remove('border-green-500', 'bg-green-50', 'border-red-500', 'bg-red-50');
+                
+                if (select.value === answer) {
+                    score++;
+                    select.classList.add('border-green-500', 'bg-green-50');
+                } else if (select.value !== "") {
+                    select.classList.add('border-red-500', 'bg-red-50');
+                }
+            });
+
+            const scoreDisplay = document.getElementById('ex2-score');
+            scoreDisplay.querySelector('span').innerText = score;
+            scoreDisplay.classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
